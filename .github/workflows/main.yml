@@ -20,7 +20,7 @@ jobs:
 
       - name: تثبيت المكتبات
         run: |
-          pip install python-telegram-bot pycountry
+        pip install python-telegram-bot pycountry Babel
 
       - name: تشغيل البوت
         env:
