@@ -22,7 +22,9 @@ async def countries(update: Update, context: ContextTypes.DEFAULT_TYPE):
         "🌍 قائمة دول العالم:\n\n" + "\n".join(countries_list)
     )
 
-app = Application.builder().token("ضع_توكن_البوت_هنا").build()
+import os
+
+app = Application.builder().token(os.getenv("BOT_TOKEN")).build()
 
 app.add_handler(CommandHandler("start", start))
 app.add_handler(CommandHandler("countries", countries))
